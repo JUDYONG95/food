@@ -1,0 +1,6 @@
+{
+  "name": "Random Food Generator",
+  "description": "A gorgeous, interactive application to help you decide what to eat with customizable food options, spinning wheel, dietary filters, and a visual slot roller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
